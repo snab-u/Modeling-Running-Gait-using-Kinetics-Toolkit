@@ -1,2 +1,4 @@
 # Modeling-Running-Gait-using-Kinetics-Toolkit
 Using Kinetics Toolkit's player tool, I modeled public lab datasets from a database of .c3d files to understand kinematics on a deeper level through the implementation of rigid bodies created by vectors and points across a timeseries.
+
+In this repository I modeled the running gait of a participant of a biomechanics paper called "A biomechanics dataset of healthy human walking at various speeds, step lengths and step widths" (Zee et al., 2022). The code can be interchangable with any file from that paper, since all metadata should be the same. The files can be accessed here: https://springernature.figshare.com/articles/dataset/Level_1_-_C3D_files/19718500?backTo=%2Fcollections%2FA_biomechanics_dataset_of_healthy_human_walking_at_various_speeds_step_lengths_and_step_widths%2F5897423&file=35020438
